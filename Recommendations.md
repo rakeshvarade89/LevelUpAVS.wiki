@@ -7,11 +7,19 @@
 1. Identify a single network segment
 1. Define the virtual network gateway
 1. Define VMware HCX network segments
-1. Discovery and Assessment : Check pre-requiste (https://docs.microsoft.com/en-us/azure/migrate/migrate-appliance) for discovery and assessment
+1. Discovery and Assessment: [Check pre-requisite](https://docs.microsoft.com/en-us/azure/migrate/migrate-appliance) for discovery and assessment
 
 ## Identity
 1. Don't use cloudadmin account for day-to-day operations.
 2. You can use Run Command in AVS for adding external identity source for vCenter Server.
 
-##Governance:
+## Networking
+Recommended to use Hub and Spoke model
+Hub Network will host Firewall, shared subnet, Bastion Host or Jumbox, App Gateway<br> 
+Spoke network will have other PaaS services hosted
+
+![image](https://user-images.githubusercontent.com/47140717/171122868-09df64e0-4bd3-4a10-adc7-9c45e24fafbf.png)
+
+
+## Governance:
 1. 
